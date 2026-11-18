@@ -17,7 +17,7 @@
 %global rc_openonly 1
 
 Name:		nvidia
-Version:	620.70.06
+Version:	620.73.04
 # Sometimes helpers (persistenced, modprobe) don't change and aren't
 # retagged. When possible, helpers_version should be set to %{version}.
 %define helpers_version %{version}
