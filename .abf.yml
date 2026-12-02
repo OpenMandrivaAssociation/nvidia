@@ -1,6 +1,6 @@
 sources:
-  NVIDIA-Linux-x86_64-620.73.04.run: 50d25c60dd1f725cef3cbfd951239d5cbd5e53de
-  NVIDIA-Linux-aarch64-620.73.04.run: bac001f579f942a295db20da37d4bb208d61d443
-  nvidia-persistenced-620.73.04.tar.bz2: 3be4f063e9c6334cad20ef14614100b7128438ed
-  nvidia-modprobe-620.73.04.tar.bz2: ca1f25c70ff5c68c2edea75ef407a0bbdc90d7ba
-  nvidia-settings-620.73.04.tar.bz2: 91385018601e119a9ec31c65e39a0129b60bff08
+  nvidia-persistenced-620.85.02.tar.bz2: 111dcccae5d5ad89d727f552c7947968c1a7fb9a
+  nvidia-modprobe-620.85.02.tar.bz2: 613cd8f11ed5afa0144d3f385541826be86aec92
+  nvidia-settings-620.85.02.tar.bz2: ba87f5b99e0b90d541d2a421c5ee36373f41f369
+  NVIDIA-Linux-aarch64-620.85.02.run: 7057091d8d948dda1a5465cb35d7305283df2596
+  NVIDIA-Linux-x86_64-620.85.02.run: e703e62cae89fa0704c1c573eceb6904d7b74f7b
